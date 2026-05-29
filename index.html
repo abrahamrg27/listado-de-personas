@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="css/estilo.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>personas</title>
+    <link href="css/estilo.css">
+</head>
+<body onload="mostrarPersonas()">
+    <!-- contenedor para mostrar lista de personas -->
+    <div class="contenedor" id="encabezado">
+        <h1>Listado de Personas</h1>
+    </div>
+    <div class="contenedor">
+        <div class="elemento">
+            <ul id="personas">
+
+            </ul>
+        </div>
+    </div>
+<!-- contenedor para agregar personas -->
+    <div class="contenedor" id="pie">
+        <div style="text-align: center;">
+            <button style="cursor: pointer" onclick="agregarPersona()">+</button>
+        </div>
+    <!--formulario para agregar persona-->
+        <form id="formulario" >
+        <input type="text" id="nombre" placeholder="Nombre" >
+        <input type="text" id="apellido" placeholder="Apellido" >
+        </form> 
+    </div>   
+    <script src="js/persona.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

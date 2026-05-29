@@ -1,0 +1,30 @@
+// Clase Persona
+const personas = [
+    new Persona('Juan', 'Pérez'),
+    new Persona('Karla', 'Lara')
+];
+        // Funciones
+function mostrarPersonas(){
+    console.log('Mostrar personas');
+    let text = '';
+    for(let persona of personas){
+        console.log(persona);
+        text += `<li>${persona.nombre} ${persona.apellido}</li>`;
+    }
+    document.getElementById('personas').innerHTML = text;
+}
+// Agregar personas
+function agregarPersona(){
+    const forms = document.forms['formulario'];
+    const nombre = forms['nombre'];
+    const apellido = forms['apellido'];
+    if(nombre.value != '' && apellido.value != ''){
+        // Crear un nuevo objeto persona
+    const persona = new Persona(nombre.value, apellido.value);
+    console.log(persona);
+    personas.push(persona);
+    mostrarPersonas();
+    }else{
+        alert('Debe ingresar un nombre y un apellido');
+}
+}
